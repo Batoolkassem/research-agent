@@ -1,0 +1,12 @@
+smolagents[gradio]
+groq
+langchain
+langchain-community
+langchain-chroma
+langchain-huggingface
+sentence-transformers
+chromadb
+pypdf
+python-dotenv
+pytz
+pyyaml
